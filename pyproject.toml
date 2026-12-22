@@ -1,0 +1,16 @@
+[project]
+name = "neu-smart-academic-companion"
+version = "0.15.0"
+description = "Read-only academic desktop preview with fictitious sample data"
+requires-python = ">=3.12,<3.14"
+dependencies = ["flet==0.28.3", "flet-desktop==0.28.3", "tzdata==2026.5", "winotify==1.1.0; sys_platform == 'win32'"]
+
+[tool.flet]
+org = "org.studentproject"
+product = "NEU Smart Academic Companion"
+company = "Student project - unofficial"
+
+[tool.flet.app]
+path = "."
+module = "main"
+

@@ -1,0 +1,22 @@
+Upstream license texts supplied alongside local installed-package notices.
+
+flet-0.28.3/LICENSE.txt
+https://raw.githubusercontent.com/flet-dev/flet/v0.28.3/LICENSE
+
+cpython-3.12.14/INCORPORATED-SOFTWARE-NOTICES.rst
+https://raw.githubusercontent.com/python/cpython/v3.12.14/Doc/license.rst
+
+openssl-3.5.8/LICENSE.txt
+https://raw.githubusercontent.com/openssl/openssl/openssl-3.5.8/LICENSE.txt
+
+libffi/LICENSE.txt
+https://raw.githubusercontent.com/libffi/libffi/master/LICENSE
+
+expat-2.8.3/COPYING.txt
+https://raw.githubusercontent.com/libexpat/libexpat/R_2_8_3/COPYING
+
+sqlite/LICENSE.md
+https://raw.githubusercontent.com/sqlite/sqlite/master/LICENSE.md
+
+mozilla/MPL-2.0.txt
+https://www.mozilla.org/media/MPL/2.0/index.txt

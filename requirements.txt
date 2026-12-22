@@ -1,0 +1,5 @@
+-c constraints.txt
+flet==0.28.3
+flet-desktop==0.28.3
+winotify==1.1.0; sys_platform == "win32"
+tzdata==2026.5

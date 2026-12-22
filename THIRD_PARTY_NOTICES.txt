@@ -1,0 +1,57 @@
+NEU Companion - Third-party notices
+===================================
+
+These licenses apply to the named third-party components only.
+They do not assign a license to the NEU Companion application source.
+Unmodified license texts and copyright notices are in licenses/.
+
+Desktop runtime packages (installed build versions):
+
+- anyio 4.15.1: MIT
+  licenses/packages/anyio-4.15.1/licenses/LICENSE
+- certifi 2026.7.22: MPL-2.0
+  licenses/packages/certifi-2026.7.22/licenses/LICENSE
+- click 8.5.0: BSD-3-Clause
+  licenses/packages/click-8.5.0/licenses/LICENSE.txt
+- flet 0.28.3: Apache-2.0
+  licenses/upstream/flet-0.28.3/LICENSE.txt
+- flet-desktop 0.28.3: Apache-2.0
+  licenses/packages/flet-desktop-0.28.3/flet_desktop/app/flet/data/flutter_assets/NOTICES.Z
+  licenses/upstream/flet-0.28.3/LICENSE.txt
+- h11 0.16.0: MIT
+  licenses/packages/h11-0.16.0/licenses/LICENSE.txt
+- httpcore 1.0.9: BSD-3-Clause
+  licenses/packages/httpcore-1.0.9/licenses/LICENSE.md
+- httpx 0.28.1: BSD-3-Clause
+  licenses/packages/httpx-0.28.1/licenses/LICENSE.md
+- idna 3.20: BSD-3-Clause
+  licenses/packages/idna-3.20/licenses/LICENSE.md
+- oauthlib 3.3.1: BSD-3-Clause
+  licenses/packages/oauthlib-3.3.1/licenses/LICENSE
+- pyinstaller 6.22.3: GPLv2-or-later with a special exception which allows to use PyInstaller to build and distribute non-free programs (including commercial ones)
+  licenses/packages/pyinstaller-6.22.3/licenses/COPYING.txt
+- repath 0.9.0: MIT
+  licenses/packages/repath-0.9.0/LICENSE
+- six 1.17.0: MIT
+  licenses/packages/six-1.17.0/LICENSE
+- typing_extensions 4.16.0: PSF-2.0
+  licenses/packages/typing-extensions-4.16.0/licenses/LICENSE
+- tzdata 2026.5: Apache-2.0
+  licenses/packages/tzdata-2026.5/licenses/LICENSE
+  licenses/packages/tzdata-2026.5/licenses/licenses/LICENSE_APACHE
+- winotify 1.1.0: MIT
+  licenses/packages/winotify-1.1.0/LICENSE
+
+CPython 3.12.14: licenses/python/LICENSE.txt
+Python runtime incorporated-software notices: licenses/upstream/cpython-3.12.14/
+Native OpenSSL, Expat, libffi and SQLite notices: licenses/upstream/
+Microsoft runtime terms supplied with Python are in licenses/python/LICENSE.txt.
+Flutter/Dart and bundled plugin notices: licenses/flutter/NOTICES.txt
+The original compressed Flutter notice is also preserved as NOTICES.Z.
+The PyInstaller notice includes the bootloader exception and runtime-hook terms.
+
+Certifi's unmodified certificate source is included in the Windows runtime at
+NEUCompanion/_internal/certifi/cacert.pem. Its MPL-2.0 license is in
+licenses/upstream/mozilla/MPL-2.0.txt; the package's attribution is retained above.
+
+Supplemental upstream license source URLs: licenses/upstream/SOURCES.txt

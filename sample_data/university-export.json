@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "source_id": "DEMO-STUDENT-001-2026-FALL",
+  "generated_at": "2026-12-22T16:12:28.291851+00:00",
+  "is_demo": true,
+  "courses": [
+    {
+      "external_id": "c101",
+      "code": "DEMO-IMP101",
+      "title": "Örnek Yazılım Tasarımı",
+      "instructor": "Kurgusal Öğretim Üyesi E",
+      "credits": 3,
+      "details": {
+        "source_name": "Örnek kampüs sistemi",
+        "source_url": "https://example.invalid/courses/c101",
+        "published_at": "2026-12-22T16:12:28.291851+00:00"
+      }
+    },
+    {
+      "external_id": "c102",
+      "code": "DEMO-IMP102",
+      "title": "Örnek Veri Analizi",
+      "instructor": "Kurgusal Öğretim Üyesi F",
+      "credits": 4,
+      "details": {
+        "source_name": "Örnek kampüs sistemi",
+        "source_url": "https://example.invalid/courses/c102",
+        "published_at": "2026-12-22T16:12:28.291851+00:00"
+      }
+    },
+    {
+      "external_id": "c103",
+      "code": "DEMO-IMP103",
+      "title": "Örnek Teknik İngilizce",
+      "credits": 3,
+      "grade_points": 3.5,
+      "details": {
+        "source_name": "Örnek kampüs sistemi",
+        "source_url": "https://example.invalid/courses/c103",
+        "published_at": "2026-12-22T16:12:28.291851+00:00"
+      }
+    },
+    {
+      "external_id": "c104",
+      "code": "DEMO-IMP104",
+      "title": "Örnek Programlama",
+      "credits": 4,
+      "grade_points": 3.0,
+      "details": {
+        "source_name": "Örnek kampüs sistemi",
+        "source_url": "https://example.invalid/courses/c104",
+        "published_at": "2026-12-22T16:12:28.291851+00:00"
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "external_id": "a1",
+      "course_external_id": "c101",
+      "title": "Vize",
+      "weight": 40,
+      "score": 68,
+      "is_final": false,
+      "details": {
+        "source_name": "Örnek öğrenci işleri",
+        "source_url": "https://example.invalid/assessments/a1",
+        "published_at": "2026-12-22T16:12:28.291851+00:00"
+      }
+    },
+    {
+      "external_id": "a2",
+      "course_external_id": "c101",
+      "title": "Final",
+      "weight": 60,
+      "score": null,
+      "is_final": true,
+      "details": {
+        "source_name": "Örnek öğrenci işleri",
+        "source_url": "https://example.invalid/assessments/a2",
+        "published_at": "2026-12-22T16:12:28.291851+00:00"
+      }
+    },
+    {
+      "external_id": "a3",
+      "course_external_id": "c102",
+      "title": "Vize",
+      "weight": 40,
+      "score": null,
+      "is_final": false,
+      "details": {
+        "source_name": "Örnek öğrenci işleri",
+        "source_url": "https://example.invalid/assessments/a3",
+        "published_at": "2026-12-22T16:12:28.291851+00:00"
+      }
+    },
+    {
+      "external_id": "a4",
+      "course_external_id": "c102",
+      "title": "Final",
+      "weight": 60,
+      "score": null,
+      "is_final": true,
+      "details": {
+        "source_name": "Örnek öğrenci işleri",
+        "source_url": "https://example.invalid/assessments/a4",
+        "published_at": "2026-12-22T16:12:28.291851+00:00"
+      }
+    },
+    {
+      "external_id": "a5",
+      "course_external_id": "c103",
+      "title": "Final",
+      "weight": 100,
+      "score": 88,
+      "is_final": true,
+      "details": {
+        "source_name": "Örnek öğrenci işleri",
+        "source_url": "https://example.invalid/assessments/a5",
+        "published_at": "2026-12-22T16:12:28.291851+00:00"
+      }
+    },
+    {
+      "external_id": "a6",
+      "course_external_id": "c104",
+      "title": "Final",
+      "weight": 100,
+      "score": 81,
+      "is_final": true,
+      "details": {
+        "source_name": "Örnek öğrenci işleri",
+        "source_url": "https://example.invalid/assessments/a6",
+        "published_at": "2026-12-22T16:12:28.291851+00:00"
+      }
+    }
+  ],
+  "tasks": [
+    {
+      "external_id": "t1",
+      "course_external_id": "c101",
+      "title": "Kurgusal tasarım ödevi",
+      "due_date": "2026-12-25",
+      "kind": "Ödev",
+      "details": {
+        "source_name": "Örnek kampüs sistemi",
+        "source_url": "https://example.invalid/tasks/t1",
+        "published_at": "2026-12-22T16:12:28.291851+00:00",
+        "description": "Bir kütüphane uygulaması için sınıfları ve ilişkileri gösteren kısa bir tasarım hazırlayın.",
+        "time": "23:59",
+        "timezone": "Europe/Istanbul",
+        "attachments": [
+          {
+            "name": "Ödev yönergesi.pdf",
+            "url": "https://example.invalid/files/design-assignment.pdf"
+          }
+        ]
+      }
+    },
+    {
+      "external_id": "t2",
+      "course_external_id": "c102",
+      "title": "Kurgusal veri projesi",
+      "due_date": "2026-12-29",
+      "kind": "Proje",
+      "details": {
+        "source_name": "Örnek kampüs sistemi",
+        "source_url": "https://example.invalid/tasks/t2",
+        "published_at": "2026-12-22T16:12:28.291851+00:00",
+        "description": "Paylaşılan örnek veri üzerinde temel analizleri tamamlayın.",
+        "time": "17:00",
+        "timezone": "Europe/Istanbul"
+      }
+    },
+    {
+      "external_id": "sample-exam",
+      "course_external_id": "c102",
+      "title": "Örnek Veri Analizi sınavı",
+      "kind": "Sınav",
+      "due_date": "2026-12-23",
+      "details": {
+        "source_name": "Örnek kampüs sistemi",
+        "source_url": "https://example.invalid/tasks/sample-exam",
+        "published_at": "2026-12-22T16:12:28.291851+00:00",
+        "time": "10:00",
+        "room": "B102",
+        "timezone": "Asia/Nicosia"
+      }
+    }
+  ],
+  "schedule": [
+    {
+      "external_id": "s1",
+      "course_external_id": "c101",
+      "weekday": 0,
+      "start_time": "15:00",
+      "end_time": "16:30",
+      "room": "Örnek A101",
+      "details": {
+        "source_name": "Örnek kampüs sistemi",
+        "source_url": "https://example.invalid/schedule/s1",
+        "published_at": "2026-12-22T16:12:28.291851+00:00",
+        "timezone": "Asia/Nicosia"
+      }
+    },
+    {
+      "external_id": "s2",
+      "course_external_id": "c102",
+      "weekday": 2,
+      "start_time": "15:00",
+      "end_time": "16:30",
+      "room": "Örnek B102",
+      "details": {
+        "source_name": "Örnek kampüs sistemi",
+        "source_url": "https://example.invalid/schedule/s2",
+        "published_at": "2026-12-22T16:12:28.291851+00:00",
+        "timezone": "Asia/Nicosia"
+      }
+    }
+  ],
+  "complete": true,
+  "academic_record": {
+    "gpa": 2.87,
+    "gpa_scale": 4,
+    "term": "2026–2027 Güz · Örnek",
+    "source_name": "Örnek öğrenci işleri"
+  },
+  "announcements": [
+    {
+      "external_id": "news1",
+      "course_external_id": "c101",
+      "title": "Proje grupları açıklandı",
+      "body": "Kurgusal duyuru: proje grupları ders sayfasında paylaşıldı.",
+      "published_at": "2026-12-22T16:12:28.291851+00:00",
+      "details": {
+        "source_name": "Örnek kampüs sistemi",
+        "source_url": "https://example.invalid/announcements/news1",
+        "published_at": "2026-12-22T16:12:28.291851+00:00"
+      }
+    }
+  ]
+}

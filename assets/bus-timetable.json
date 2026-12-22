@@ -1,0 +1,286 @@
+{
+  "source_url": "https://bus.neu.edu.tr/",
+  "verified_at": "2026-10-29",
+  "timezone": "Asia/Nicosia",
+  "routes": [
+    {
+      "id": "01",
+      "name": "Kampüs - Lefkoşa",
+      "campus_departure": true,
+      "weekdays": [
+        "06:45",
+        "07:15",
+        "08:15",
+        "09:15",
+        "10:15",
+        "11:15",
+        "12:15",
+        "13:15",
+        "14:15",
+        "15:15",
+        "16:15",
+        "17:15",
+        "18:15",
+        "19:15",
+        "20:15",
+        "22:15"
+      ],
+      "stops": [
+        "YDÜ Kampüs Ana Durak (8. Yurt Önü)",
+        "Near East Bank Durağı",
+        "Honda Durağı",
+        "Çangar Durağı",
+        "Kaymaklı Eski Mezarlık Durağı",
+        "Terminal Durağı",
+        "Girne Kapısı Durağı",
+        "Kumsal Park Durağı",
+        "Sağlık Bakanlığı Durağı",
+        "Tepehome Durağı",
+        "Lefkoşa Hastane Durağı",
+        "YDÜ Hukuk Fakültesi Durağı",
+        "YDÜ Kampüs Ana Durak (8.Yurt Önü)",
+        "Fuar Durağı"
+      ]
+    },
+    {
+      "id": "02",
+      "name": "Kampüs - Kızılbaş",
+      "campus_departure": true,
+      "weekdays": [
+        "07:15",
+        "08:15",
+        "09:15",
+        "10:15",
+        "11:15",
+        "12:15",
+        "13:15",
+        "14:15",
+        "15:15",
+        "16:15",
+        "17:15",
+        "18:15",
+        "19:15"
+      ],
+      "stops": [
+        "YDÜ Kampüs Ana Durak (8. Yurt Önü)",
+        "Near East Bank Durağı",
+        "Hamitköy İlkokul Durağı",
+        "Aydem Market Durağı",
+        "Cadde Mutfak Durağı",
+        "Ayşe Muhtar Durağı",
+        "Atatürk Öğretmen Akademisi Durağı",
+        "Belediye Pazarı Durağı",
+        "Kampanya Market Durağı",
+        "Domuzcular Burnu Durağı",
+        "Devpa Market Durağı",
+        "YDÜ Hukuk Fakültesi Durağı",
+        "YDÜ Kampüs Ana Durak (8. Yurt Önü)"
+      ]
+    },
+    {
+      "id": "03",
+      "name": "Kampüs - Gönyeli",
+      "campus_departure": true,
+      "weekdays": [
+        "06:45",
+        "07:15",
+        "08:15",
+        "09:15",
+        "10:15",
+        "11:15",
+        "12:15",
+        "13:15",
+        "14:15",
+        "15:15",
+        "16:15",
+        "17:15",
+        "18:15",
+        "19:15",
+        "20:15",
+        "22:15"
+      ],
+      "stops": [
+        "YDÜ Kampüs Ana Durak (8. Yurt Önü)",
+        "Near East Bank Durağı",
+        "Gönyeli Stad Durağı",
+        "Livera Durağı",
+        "Yalçın Park Durağı",
+        "Asker Durağı",
+        "Büyük Kiler Durağı",
+        "Deniz Kırtasiye Durağı",
+        "Küçük Kiler Durağı",
+        "Fuar Durağı",
+        "YDÜ Hukuk Fakültesi Durağı",
+        "YDÜ Kampüs Ana Durak (8.Yurt Önü)"
+      ]
+    },
+    {
+      "id": "04",
+      "name": "Kampüs - Yenikent / Gönyeli",
+      "campus_departure": true,
+      "weekdays": [
+        "07:15",
+        "08:15",
+        "09:15",
+        "10:15",
+        "11:15",
+        "12:15",
+        "13:15",
+        "14:15",
+        "15:15",
+        "16:15",
+        "17:15",
+        "18:15",
+        "19:15",
+        "20:15",
+        "22:15"
+      ],
+      "stops": [
+        "YDÜ Kampüs Ana Durak (8. Yurt Önü)",
+        "Near East Bank Durağı",
+        "Üst Geçit Durağı",
+        "Arda Market Durağı",
+        "Sarı Taşlar Durağı",
+        "İr-mar Market Durağı",
+        "Talihsiz Market Durağı",
+        "Ersoy Apt. Durağı",
+        "YDÜ Hukuk Fakültesi Durağı",
+        "YDÜ Kampüs Ana Durak (8.Yurt Önü)"
+      ]
+    },
+    {
+      "id": "05",
+      "name": "Kampüs - Yenikent",
+      "campus_departure": true,
+      "weekdays": [
+        "07:15",
+        "08:15",
+        "09:15",
+        "10:15",
+        "11:15",
+        "12:15",
+        "13:15",
+        "14:15",
+        "15:15",
+        "16:15",
+        "17:15",
+        "18:15",
+        "19:15",
+        "20:15",
+        "22:15"
+      ],
+      "stops": [
+        "YDÜ Kampüs Ana Durak (8. Yurt Önü)",
+        "Near East Bank Durağı",
+        "Demir Market Durağı",
+        "Yeni Yüzyıl Okul Durağı",
+        "Metehan Çemberi Durağı",
+        "Belça Durağı",
+        "Küçük Kiler Durağı",
+        "Arçelik Durağı",
+        "Gönyeli Belediyesi Durağı",
+        "Skylap Durağı",
+        "YDÜ Hukuk Fakültesi Durağı",
+        "YDÜ Kampüs Ana Durak (8. Yurt Önü)"
+      ]
+    },
+    {
+      "id": "06",
+      "name": "Kampüs - Girne",
+      "campus_departure": true,
+      "weekdays": [
+        "07:00",
+        "08:00",
+        "10:00",
+        "13:30",
+        "15:30",
+        "18:00"
+      ],
+      "stops": [
+        "Sulu Çember",
+        "Kar Market",
+        "Paşa Otel",
+        "Girne Üniversitesi",
+        "Göçmen Börekçi",
+        "Girne Oto Galeri",
+        "Yılsay Lastikçi / Boğaz",
+        "YDÜ"
+      ]
+    },
+    {
+      "id": "07",
+      "name": "Girne - Kampüs",
+      "campus_departure": false,
+      "weekdays": [
+        "07:30",
+        "11:00",
+        "13:00",
+        "14:30",
+        "17:00",
+        "19:00"
+      ],
+      "stops": [
+        "Sulu Çember",
+        "Kar Market",
+        "Paşa Otel",
+        "Girne Üniversitesi",
+        "Göçmen Börekçi",
+        "Girne Oto Galeri",
+        "Yılsay Lastikçi / Boğaz",
+        "YDÜ"
+      ]
+    },
+    {
+      "id": "08",
+      "name": "Kampüs - Güzelyurt",
+      "campus_departure": true,
+      "weekdays": [
+        "08:00",
+        "14:00",
+        "18:00"
+      ],
+      "stops": [
+        "YDÜ Kampüs",
+        "Eğitim Sarayı Durağı"
+      ]
+    },
+    {
+      "id": "09",
+      "name": "Güzelyurt - Kampüs",
+      "campus_departure": false,
+      "weekdays": [
+        "07:00"
+      ],
+      "stops": [
+        "YDÜ Kampüs",
+        "Eğitim Sarayı Durağı"
+      ]
+    },
+    {
+      "id": "10",
+      "name": "Kampüs - Gazimağusa",
+      "campus_departure": true,
+      "weekdays": [
+        "14:00",
+        "18:00"
+      ],
+      "stops": [
+        "Mağusa Anıt Çemberi İtimat Yazıhanesi",
+        "YDÜ Kampüs"
+      ]
+    },
+    {
+      "id": "11",
+      "name": "Gazimağusa - Kampüs",
+      "campus_departure": false,
+      "weekdays": [
+        "07:00",
+        "11:00"
+      ],
+      "stops": [
+        "Mağusa Anıt Çemberi İtimat Yazıhanesi",
+        "YDÜ Kampüs"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "verified_at": "2026-10-29",
+  "academic_year": "2026–2027",
+  "dates": [
+    {
+      "start": "2026-09-14",
+      "end": "2026-09-18",
+      "title": "Ders alma",
+      "url": "https://neu.edu.tr/akademik/akademik-takvim/",
+      "audience": "general"
+    },
+    {
+      "start": "2026-09-21",
+      "end": "2026-09-21",
+      "title": "Derslerin başlaması",
+      "url": "https://neu.edu.tr/akademik/akademik-takvim/",
+      "audience": "general"
+    },
+    {
+      "start": "2026-10-09",
+      "end": "2026-10-09",
+      "title": "Ders ekleme / bırakma için son gün",
+      "url": "https://neu.edu.tr/akademik/akademik-takvim/",
+      "audience": "general"
+    },
+    {
+      "start": "2026-10-23",
+      "end": "2026-10-23",
+      "title": "Geç kayıt için son gün",
+      "url": "https://neu.edu.tr/akademik/akademik-takvim/",
+      "audience": "general"
+    },
+    {
+      "start": "2026-10-29",
+      "end": "2026-10-29",
+      "title": "Resmî tatil",
+      "url": "https://neu.edu.tr/akademik/akademik-takvim/",
+      "audience": "general"
+    },
+    {
+      "start": "2026-11-07",
+      "end": "2026-11-14",
+      "title": "Ara sınav dönemi",
+      "url": "https://neu.edu.tr/akademik/akademik-takvim/",
+      "audience": "general"
+    },
+    {
+      "start": "2026-11-15",
+      "end": "2026-11-15",
+      "title": "Resmî tatil",
+      "url": "https://neu.edu.tr/akademik/akademik-takvim/",
+      "audience": "general"
+    },
+    {
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "title": "Dersten çekilme için son gün",
+      "url": "https://neu.edu.tr/akademik/akademik-takvim/",
+      "audience": "general"
+    },
+    {
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "title": "Öğrenciler için idari tatil",
+      "url": "https://neu.edu.tr/akademik/akademik-takvim/",
+      "audience": "general"
+    },
+    {
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "title": "Derslerin bitişi",
+      "url": "https://neu.edu.tr/akademik/akademik-takvim/",
+      "audience": "general"
+    },
+    {
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "title": "Resmî tatil",
+      "url": "https://neu.edu.tr/akademik/akademik-takvim/",
+      "audience": "general"
+    },
+    {
+      "start": "2027-01-04",
+      "end": "2027-01-13",
+      "title": "Final sınav dönemi",
+      "url": "https://neu.edu.tr/akademik/akademik-takvim/",
+      "audience": "general"
+    },
+    {
+      "start": "2027-01-19",
+      "end": "2027-01-20",
+      "title": "Mezuniyet törenleri",
+      "url": "https://neu.edu.tr/akademik/akademik-takvim/",
+      "audience": "general"
+    },
+    {
+      "start": "2027-02-01",
+      "end": "2027-02-05",
+      "title": "Diploma teslim dönemi",
+      "url": "https://neu.edu.tr/akademik/akademik-takvim/",
+      "audience": "general"
+    },
+    {
+      "start": "2027-02-03",
+      "end": "2027-02-05",
+      "title": "Ders alma",
+      "url": "https://neu.edu.tr/akademik/akademik-takvim/",
+      "audience": "general"
+    },
+    {
+      "start": "2027-02-08",
+      "end": "2027-02-08",
+      "title": "Derslerin başlaması",
+      "url": "https://neu.edu.tr/akademik/akademik-takvim/",
+      "audience": "general"
+    },
+    {
+      "start": "2027-02-26",
+      "end": "2027-02-26",
+      "title": "Ders ekleme / bırakma için son gün",
+      "url": "https://neu.edu.tr/akademik/akademik-takvim/",
+      "audience": "general"
+    },
+    {
+      "start": "2027-03-05",
+      "end": "2027-03-05",
+      "title": "Geç kayıt için son gün",
+      "url": "https://neu.edu.tr/akademik/akademik-takvim/",
+      "audience": "general"
+    },
+    {
+      "start": "2027-03-09",
+      "end": "2027-03-11",
+      "title": "Resmî tatil",
+      "url": "https://neu.edu.tr/akademik/akademik-takvim/",
+      "audience": "general"
+    },
+    {
+      "start": "2027-04-05",
+      "end": "2027-04-10",
+      "title": "Ara sınav dönemi",
+      "url": "https://neu.edu.tr/akademik/akademik-takvim/",
+      "audience": "general"
+    },
+    {
+      "start": "2026-11-16",
+      "end": "2026-11-20",
+      "title": "İngilizce hazırlık modül 1 final dönemi",
+      "url": "https://neu.edu.tr/akademik/akademik-takvim/",
+      "audience": "prep"
+    },
+    {
+      "start": "2027-01-11",
+      "end": "2027-01-17",
+      "title": "Tıp dönem 4: dönem arası",
+      "url": "https://neu.edu.tr/akademik/akademik-takvim/",
+      "audience": "medicine"
+    },
+    {
+      "start": "2027-02-04",
+      "end": "2027-02-04",
+      "title": "Lisansüstü İngilizce yeterlik sınavı",
+      "url": "https://neu.edu.tr/akademik/akademik-takvim/",
+      "audience": "postgraduate"
+    }
+  ],
+  "news": [
+    {
+      "title": "Arazi Çalışmaları Eski Okyanusun Peşinde: Uygulamalı Jeomorfoloji Araştırma Gezisi",
+      "url": "https://neu.edu.tr/arazi-calismalari-eski-okyanusun-pesinde-uygulamali-jeomorfoloji-arastirma-gezisi/",
+      "published_at": "2026-10-27T09:32:00+03:00",
+      "summary": "Geziye ilişkin ayrıntılar ve katılım bilgisi resmî duyuruda."
+    },
+    {
+      "title": "Öğrencilere Yönelik Ücretsiz Tenis Kursu",
+      "url": "https://neu.edu.tr/ogrencilere-yonelik-ucretsiz-tenis-kursu/",
+      "published_at": "2026-10-21T16:12:00+03:00",
+      "summary": "Kursun tarih ve katılım koşulları için duyuruyu aç."
+    },
+    {
+      "title": "Fakülteler Arası Futsal Turnuvası",
+      "url": "https://neu.edu.tr/fakulteler-arasi-futsal-turnuvasi-2/",
+      "published_at": "2026-10-21T10:13:00+03:00",
+      "summary": "Turnuva ayrıntıları resmî duyuruda."
+    },
+    {
+      "title": "INFTEC’26: Veri bilimi ve bilgi teknolojileri kongresi",
+      "url": "https://neu.edu.tr/yakin-dogu-universitesinde-yapay-zeka-ve-bilgi-teknolojileri-zirvesi-13-ulkeden-42-arastirmaci-bir-araya-geldi/",
+      "published_at": "2026-10-26T08:36:00+03:00",
+      "summary": "Gerçekleşen kongreden araştırma ve iş birliği haberleri."
+    },
+    {
+      "title": "Lisansüstü burs başvurusu · 2026–27 güz",
+      "url": "https://neu.edu.tr/yakin-dogu-universitesi-lisansustu-egitim-bursu-basvurusu-2026-2027-guz-donemi/",
+      "published_at": "2026-05-11T09:31:00+03:00",
+      "summary": "23 Eylül güncellemesinde süre uzatımı duyurulmuş. Yeni son tarih belirtilmemiş; başvuru durumunu enstitüden doğrula.",
+      "audience": "postgraduate"
+    }
+  ],
+  "directory": [
+    {
+      "id": "documents",
+      "title": "Öğrenci belgesi / transkript",
+      "title_en": "Student letter / transcript",
+      "unit": "Öğrenci İşleri",
+      "unit_en": "Student Affairs",
+      "description": "Belge talebi ve başvuru yolu için öğrenci işleri sayfası.",
+      "description_en": "Official information on requesting student documents.",
+      "url": "https://neu.edu.tr/ogrenci/ogrenci-isleri/"
+    },
+    {
+      "id": "registration",
+      "title": "Kayıt ve ders işlemleri",
+      "title_en": "Registration and enrolment",
+      "unit": "Öğrenci İşleri",
+      "unit_en": "Student Affairs",
+      "description": "Kayıt, ders kaydı, akademik izin ve öğrenci kartı işlemleri.",
+      "description_en": "Registration, academic leave and student card procedures.",
+      "url": "https://neu.edu.tr/ogrenci/ogrenci-isleri/"
+    },
+    {
+      "id": "fees",
+      "title": "Harç ve ödeme işlemleri",
+      "title_en": "Tuition and payments",
+      "unit": "Öğrenci Muhasebesi",
+      "unit_en": "Student Accounts",
+      "description": "Ödeme planı ve sınava giriş belgesi onayı için birim bilgileri.",
+      "description_en": "Office information for payment plans and exam-entry approval.",
+      "url": "https://neu.edu.tr/ogrenci/ogrenci-isleri/"
+    },
+    {
+      "id": "appeal",
+      "title": "Not itirazı",
+      "title_en": "Grade appeals",
+      "unit": "Resmî yönetmelikler",
+      "unit_en": "Official regulations",
+      "description": "Programına ait yönetmelikten ilgili birimi, süreyi ve başvuru yolunu kontrol et.",
+      "description_en": "Check your programme regulations for the office, deadline and procedure.",
+      "url": "https://neu.edu.tr/akademik/yonetmelikler/"
+    },
+    {
+      "id": "career",
+      "title": "Staj ve kariyer",
+      "title_en": "Internships and careers",
+      "unit": "Öğrenci Dekanlığı",
+      "unit_en": "Dean of Students",
+      "description": "Kariyer birimi ve öğrenci destek hizmetlerine ulaş.",
+      "description_en": "Find career services and student support contacts.",
+      "url": "https://neu.edu.tr/ogrenci/ogrenci-dekanligi/"
+    },
+    {
+      "id": "scholarships",
+      "title": "Burs bilgileri",
+      "title_en": "Scholarship information",
+      "unit": "Burslar",
+      "unit_en": "Scholarships",
+      "description": "Güncel burs koşulları ve resmî iletişim bilgileri.",
+      "description_en": "Current scholarship terms and official contact information.",
+      "url": "https://neu.edu.tr/ogrenci/burslar/"
+    }
+  ]
+}
