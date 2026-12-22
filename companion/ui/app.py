@@ -136,12 +136,15 @@ class CompanionApp:
         if icon.exists():
             self.page.window.icon = str(icon)
         self.page.on_resized = self.resize
-        self.page.on_disconnect = lambda event: setattr(self, "closed", True)
+        self.page.on_disconnect = self.disconnect
         self.page.add(self.shell)
         self.render()
         self.page.run_task(self.initialize_background_reminder)
         if self.feed is not None:
             self.page.run_task(self.feed_loop)
+
+    async def disconnect(self, event):
+        self.closed = True
 
     async def initialize_background_reminder(self):
         key = "attendance_background_enabled"
