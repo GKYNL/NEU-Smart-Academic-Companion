@@ -50,8 +50,6 @@ def build_command(root, output):
 
 
 def copy_package_files(root, output):
-    for name in ("Demo.cmd",):
-        shutil.copy2(root / "scripts" / "windows" / name, output / name)
     for name in ("LICENSE", "LICENSE.txt", "THIRD_PARTY_NOTICES.txt"):
         source = root / name
         if source.is_file():

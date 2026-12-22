@@ -1,6 +1,6 @@
 [project]
 name = "neu-smart-academic-companion"
-version = "0.15.0"
+version = "0.15.1"
 description = "Read-only academic desktop preview with fictitious sample data"
 requires-python = ">=3.12,<3.14"
 dependencies = ["flet==0.28.3", "flet-desktop==0.28.3", "tzdata==2026.5", "winotify==1.1.0; sys_platform == 'win32'"]

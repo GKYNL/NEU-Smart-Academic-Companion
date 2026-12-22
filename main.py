@@ -1,11 +1,19 @@
 """Uygulamanın başlangıç dosyası."""
 
 import argparse
-import os
+import sys
 import logging
 from logging.handlers import RotatingFileHandler
 import sqlite3
 from pathlib import Path
+
+if __name__ == "__main__" and not getattr(sys, "frozen", False):
+    if not (Path(__file__).parent / "scripts" / "bootstrap.py").is_file():
+        input("Extract the entire ZIP first. / Önce ZIP'in tamamını çıkarın. [Enter]")
+        raise SystemExit(1)
+    from scripts.bootstrap import prepare
+
+    prepare()
 
 import flet as ft
 
@@ -13,9 +21,6 @@ from companion.storage import Repository, default_data_dir
 from companion.ui import CompanionApp
 from companion.feed import configured_feed
 from companion import __version__
-
-DEMO_TIMELINE = False
-
 
 def configure_logging():
     try:
@@ -46,15 +51,12 @@ def main(page: ft.Page):
             ft.Text(str(default_data_dir()), selectable=True),
         )
         return
-    CompanionApp(page, repository, configured_feed(repository, DEMO_TIMELINE)).start()
+    CompanionApp(page, repository, configured_feed(repository)).start()
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--version", action="version", version=__version__)
-    parser.add_argument(
-        "--demo", action="store_true", help="Run the fictional automatic update scenario"
-    )
     parser.add_argument("--web", action="store_true")
     parser.add_argument("--port", type=int, default=8550)
     attendance_mode = parser.add_mutually_exclusive_group()
@@ -105,7 +107,6 @@ if __name__ == "__main__":
         except (OSError, sqlite3.Error, RuntimeError):
             raise SystemExit(2)
         raise SystemExit(0)
-    DEMO_TIMELINE = args.demo or os.environ.get("NEU_COMPANION_DEMO") == "1"
     configure_logging()
     ft.app(
         target=main,
