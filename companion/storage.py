@@ -1,5 +1,3 @@
-"""SQLite repository. Connections are short-lived and safe across Flet threads."""
-
 from contextlib import contextmanager
 from datetime import date, timedelta, datetime
 import json
@@ -135,7 +133,6 @@ class Repository:
                 CREATE INDEX IF NOT EXISTS idx_attendance_questions_pending
                     ON attendance_questions(status,day,course_id);
             """)
-            # Bu tablolar birden fazla kayıt türüne ait olduğu için silme bağlantısı burada.
             for entity in ("courses", "assessments", "tasks", "schedule", "announcements"):
                 db.executescript(f"""
                     CREATE TRIGGER IF NOT EXISTS cleanup_{entity}_details
@@ -430,7 +427,6 @@ class Repository:
             db.execute(f"DELETE FROM {table} WHERE id=?", (row_id,))
 
     def clear(self):
-        """Keep initialization marker so a deliberately empty app stays empty."""
         with self.connection() as db:
             db.execute("DELETE FROM imported_records")
             db.execute("DELETE FROM import_runs")
@@ -459,7 +455,6 @@ class Repository:
         return sorted(folder.glob("*.sqlite3"), reverse=True) if folder.exists() else []
 
     def restore(self, path):
-        """Önce doğrulanmış yedeği belleğe alır, mevcut veriyi yedekler, sonra değiştirir."""
         source_path = Path(path).resolve()
         allowed = {p.resolve() for p in self.backups()}
         if source_path not in allowed or source_path == self.path.resolve():

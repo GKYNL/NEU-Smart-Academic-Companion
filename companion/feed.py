@@ -1,5 +1,3 @@
-"""Öğrenciye özel kaynağı okur ve yerel görüntüleme kopyasını yeniler."""
-
 from datetime import date, datetime, timezone
 import hashlib
 import json
@@ -25,7 +23,6 @@ class AcademicFeed:
     def refresh(self):
         with self.lock:
             try:
-                # Keep app and background reads in order before either updates the cache.
                 with self.repo.connection() as db:
                     db.execute("BEGIN IMMEDIATE")
                     snapshot = validate_snapshot(self.provider.fetch_snapshot())
@@ -44,7 +41,6 @@ class AcademicFeed:
                 return False
 
     def _save(self, snapshot, db):
-        # Sadece satır sırası veya üretim saati değiştiyse tekrar yazma.
         content = {key: value for key, value in snapshot.items() if key != "generated_at"}
         for entity in SOURCE_FIELDS:
             content[entity] = sorted(snapshot[entity], key=lambda row: row["external_id"])
@@ -224,7 +220,6 @@ def configured_feed(repo, demo_timeline=False):
     if demo_timeline:
         return AcademicFeed(repo, DemoProvider(True), interval=5)
 
-    # Keep sample deadlines fixed when the app restarts on a different day.
     with repo.connection() as db:
         db.execute("INSERT OR IGNORE INTO settings VALUES('sample_start', ?)",
                    (date.today().isoformat(),))

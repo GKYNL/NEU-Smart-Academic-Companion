@@ -1,5 +1,3 @@
-"""Ekranlarda kullanılan küçük arayüz yardımcıları."""
-
 import flet as ft
 
 RED = "#BD0034"

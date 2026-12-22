@@ -1,5 +1,3 @@
-"""Windows bildirim düğmeleri ve arka plan hatırlatması."""
-
 from datetime import date, datetime
 from html import escape
 from pathlib import Path
@@ -19,7 +17,6 @@ _GUI_MUTEX = None
 
 
 def hold_app_mutex():
-    """Let the installer detect an open app without restricting extra app windows."""
     global _GUI_MUTEX
     if sys.platform != "win32" or _GUI_MUTEX is not None:
         return True
@@ -72,7 +69,6 @@ def protocol_command(database_path=None, prefix=None):
 
 
 def install_protocol(database_path=None):
-    """Yalnızca bu Windows kullanıcısı için bildirim yanıt bağlantısını kaydeder."""
     if sys.platform != "win32":
         return False
     try:
@@ -92,7 +88,6 @@ def install_protocol(database_path=None):
 
 
 def task_xml(database_path=None, prefix=None, start=None):
-    """Windows hatırlatıcısının görev tanımını üretir."""
     args = background_command(database_path, prefix)
     start = start or datetime.combine(date.today(), datetime.min.time()).replace(hour=8)
     root = ET.Element(
@@ -153,7 +148,6 @@ def _run(args):
 
 
 def set_background_reminder(enabled, database_path=None):
-    """Hatırlatıcıyı açar veya kapatır. Yönetici yetkisi veya parola istemez."""
     if sys.platform != "win32":
         return False
     path = None
@@ -206,7 +200,6 @@ def _remove_owned_task(expected):
     }
     result = subprocess.run(["schtasks.exe", "/Query", "/TN", TASK_NAME, "/XML"], **options)
     if result.returncode:
-        # Schtasks gives the same exit code for a missing task and a query error.
         listing = subprocess.run(["schtasks.exe", "/Query", "/FO", "CSV", "/NH"], **options)
         if listing.returncode:
             return False
@@ -237,7 +230,6 @@ def _remove_owned_protocol(expected):
             command, _ = winreg.QueryValueEx(key, "")
     except FileNotFoundError:
         return True
-    # Read only the first argument; never execute the registered command.
     match = re.match(r'^\s*(?:"([^"\r\n]+)"|([^\s"]+))(?:\s|$)', command)
     if not match or not _same_executable(match.group(1) or match.group(2), expected):
         return True
@@ -250,7 +242,6 @@ def _remove_owned_protocol(expected):
 
 
 def remove_windows_integration(executable=None):
-    """Remove only the task and URL handler owned by this installation; keep user data."""
     if sys.platform != "win32":
         return False
     expected = str(executable or sys.executable)
@@ -286,7 +277,6 @@ def send_attendance_notification(
         return False
     if database_path is not None and not install_protocol(database_path):
         return False
-    # Winotify uses a PowerShell template: course titles and other external text stay out.
     code = re.sub(r"[^A-Za-z0-9._ -]", "", question["code"])[:30]
     is_en = language == "en"
     title = "Personal attendance (unofficial)" if is_en else "Kişisel devam (resmî değil)"

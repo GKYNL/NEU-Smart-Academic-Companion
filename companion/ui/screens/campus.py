@@ -1,5 +1,3 @@
-"""Resmî tarihler, haberler, fırsatlar ve kısa işlem rehberi."""
-
 from datetime import date, datetime
 import flet as ft
 

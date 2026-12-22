@@ -1,5 +1,3 @@
-"""Gerçek sisteme bağlanmadan yeni açıklamaları canlandıran kurgusal kaynak."""
-
 from copy import deepcopy
 from datetime import datetime, timezone, date, timedelta
 from time import monotonic

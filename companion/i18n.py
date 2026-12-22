@@ -1,5 +1,3 @@
-"""Türkçe metinler anahtar olarak kullanılır. Çeviri için internet gerekmez."""
-
 EN = {
     "Ders alma": "Course registration",
     "Derslerin başlaması": "Classes begin",
@@ -414,8 +412,6 @@ def translate(language, message, **values):
 
 
 class ValidationError(ValueError):
-    """Hata metnini ve alan adını seçilen dilde göstermek için tutar."""
-
     def __init__(self, message, **values):
         self.message = message
         self.values = values

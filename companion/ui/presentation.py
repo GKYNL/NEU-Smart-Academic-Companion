@@ -1,5 +1,3 @@
-"""Ekranlarda kullanılan kısa tarih ve sıralama kuralları."""
-
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 

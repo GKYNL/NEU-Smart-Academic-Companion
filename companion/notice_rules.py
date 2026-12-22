@@ -1,5 +1,3 @@
-"""Duyurulardaki ders değişikliği ifadeleri. Kaynak kayıtları değiştirilmez."""
-
 from html.parser import HTMLParser
 import re
 import unicodedata
@@ -29,7 +27,6 @@ class PlainNotice(HTMLParser):
 
 
 def normalize_notice(text):
-    """HTML ve harf farklarını kaldırır; aynı metin aynı sonucu verir."""
     parser = PlainNotice()
     parser.feed(str(text or "")[:60000])
     plain = "".join(parser.parts).casefold().replace("ı", "i").replace("’", "'")
@@ -118,12 +115,6 @@ def _negated(clause, match, kind):
 
 
 def classify_notice(text, default_subject="general"):
-    """kind/subject/matched sinyali veya None; bir iptal kararı üretmez.
-
-    kind: cancelled, rescheduled, delayed, unavailable, possible.
-    subject: class, exam, assignment, general.
-    matched: normalize edilmiş kısa eşleşme, arayüzde kaynak metnin yerini almaz.
-    """
     plain = normalize_notice(text)
     if not plain:
         return None
@@ -146,7 +137,6 @@ def classify_notice(text, default_subject="general"):
                 if _negated(clause, match, kind):
                     negatives.add((kind, subject))
                     continue
-                # Soru, gerçekleşmiş bir değişiklik bildirimi değildir.
                 if "?" in clause or re.search(r"\b(?:mi|midir)\b", clause):
                     continue
                 category = "possible" if UNCERTAIN.search(clause) else kind

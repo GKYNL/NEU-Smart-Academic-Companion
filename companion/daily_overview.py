@@ -1,5 +1,3 @@
-"""Daily source summary and real timetable overlaps."""
-
 from datetime import date, datetime, time, timedelta, timezone
 from hashlib import sha256
 import json
@@ -14,7 +12,6 @@ def _zone(name, fallback):
 
 
 def school_zone(repo):
-    """Use an explicit campus setting, otherwise the university's local time."""
     default = ZoneInfo("Asia/Nicosia")
     for key in ("school_timezone", "study_timezone"):
         zone = _zone(repo.setting(key), None)
@@ -119,7 +116,6 @@ def _public_event(event):
 
 
 def schedule_conflicts(repo, now=None, days=7):
-    """Return upcoming intersections; date-only deadlines never create conflicts."""
     if days < 1:
         return []
     zone = school_zone(repo)
@@ -196,7 +192,6 @@ def period_deadlines(repo, first_day, days=7):
 
 
 def morning_overview(repo, now=None):
-    """Build a read-only summary of the campus day, without delivery side effects."""
     zone = school_zone(repo)
     now = _local_now(now, zone)
     classes, deadlines = _events(repo, now.date(), 1, zone)

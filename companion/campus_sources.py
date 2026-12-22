@@ -1,5 +1,3 @@
-"""Herkese açık NEU içerikleri; öğrenci hesabı veya oturum bilgisi kullanılmaz."""
-
 from datetime import date, datetime
 from email.utils import parsedate_to_datetime
 from html.parser import HTMLParser

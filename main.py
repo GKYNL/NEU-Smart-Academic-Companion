@@ -1,5 +1,3 @@
-"""Uygulamanın başlangıç dosyası."""
-
 import argparse
 import sys
 import logging
@@ -8,10 +6,10 @@ import sqlite3
 from pathlib import Path
 
 if __name__ == "__main__" and not getattr(sys, "frozen", False):
-    if not (Path(__file__).parent / "scripts" / "bootstrap.py").is_file():
+    if not (Path(__file__).parent / "companion" / "bootstrap.py").is_file():
         input("Extract the entire ZIP first. / Önce ZIP'in tamamını çıkarın. [Enter]")
         raise SystemExit(1)
-    from scripts.bootstrap import prepare
+    from companion.bootstrap import prepare
 
     prepare()
 
@@ -22,6 +20,7 @@ from companion.ui import CompanionApp
 from companion.feed import configured_feed
 from companion import __version__
 
+
 def configure_logging():
     try:
         folder = default_data_dir()
@@ -30,7 +29,6 @@ def configure_logging():
             folder / "app.log", maxBytes=512_000, backupCount=2, encoding="utf-8"
         )
     except OSError:
-        # Klasör açılamıyorsa hata ekranı yine de gösterilebilsin.
         handler = logging.NullHandler()
     logging.basicConfig(
         handlers=[handler],

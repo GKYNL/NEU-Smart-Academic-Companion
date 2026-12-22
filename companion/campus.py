@@ -1,5 +1,3 @@
-"""Kampüs önbelleği ve hatırlatmaları. Kişisel ders kayıtlarından ayrıdır."""
-
 from contextlib import contextmanager
 from datetime import date, datetime, timedelta, timezone
 import hashlib
@@ -147,7 +145,6 @@ class CampusService:
             next_attempt = (
                 datetime.fromisoformat(state["next_attempt"]) if state["next_attempt"] else now
             )
-            # Engellenen kaynağı yenile düğmesiyle tekrar tekrar zorlamayız.
             if next_attempt > now and (not force or state["status"] == "blocked"):
                 return None
             db.execute(
@@ -245,7 +242,6 @@ class CampusService:
         before = self.records(source)
         incoming = rows
         if source != "dates":
-            # RSS yalnızca son haberleri içerir; eski ilanları sırf listeden düştü diye silmeyiz.
             saved = {row["id"]: row for row in before}
             saved.update({row["id"]: row for row in rows})
             rows = sorted(saved.values(), key=lambda row: row["published_at"], reverse=True)[
@@ -291,7 +287,6 @@ class CampusService:
                 for state in states.values()
             )
         )
-        # İki bölüm aynı dışa aktarımın parçasıdır; yarım kayıt bırakmayız.
         with self.connection() as db:
             for name, rows in (("dates", dates), ("announcements", news), ("news", [])):
                 self._replace(db, name, rows)

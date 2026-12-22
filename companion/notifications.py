@@ -1,5 +1,3 @@
-"""Kaynak güncellemeleri, günün özeti ve yakın tarihler için bildirimler."""
-
 from datetime import date, datetime, timedelta
 import hashlib
 import json
@@ -128,7 +126,6 @@ class NotificationService:
         return "notice_" + kind + "_" + digest
 
     def _claim_receipt(self, key, db=None):
-        # Aynı kaydı uygulama ve Windows görevi birlikte kontrol edebilir.
         sql = "INSERT OR IGNORE INTO settings(key,value) VALUES(?, '1')"
         if db is not None:
             return db.execute(sql, (key,)).rowcount == 1

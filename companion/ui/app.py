@@ -1,5 +1,3 @@
-"""Gezinme ve uygulama penceresi. Ekranların içeriği screens klasöründedir."""
-
 from datetime import date, datetime
 import asyncio
 import logging
@@ -207,7 +205,6 @@ class CompanionApp:
                 self.render()
 
     def clock_state(self, now=None):
-        """Yalnızca ekrandaki gün veya sıradaki kayıt değiştiğinde yenile."""
         now = now or datetime.now().astimezone()
         state = [now.date().isoformat(), self.repo.setting("feed_hash")]
         if self.route in ("dashboard", "campus", "calendar"):

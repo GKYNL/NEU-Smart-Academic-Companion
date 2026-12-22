@@ -5,7 +5,6 @@ from .presentation import short_date
 
 
 def score_chart(app, points, compact=False):
-    """Each bar is one published assessment, on its original 0–100 scale."""
     if not points:
         return ft.Container(
             ft.Column(

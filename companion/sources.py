@@ -1,5 +1,3 @@
-"""Yetkili dışa aktarım verilerini ortak bir biçime çeviren salt okunur adaptörler."""
-
 from datetime import date, datetime, timedelta, timezone
 import json
 from pathlib import Path
@@ -41,7 +39,6 @@ def safe_web_url(value):
 
 
 def normalize_details(value):
-    """İsteğe bağlı kaynak alanları yoksa boş bırak; geçersiz bağlantıyı gösterme."""
     if not isinstance(value, dict):
         return {}
     details = {}
@@ -87,7 +84,6 @@ def normalize_details(value):
 
 
 def academic_record(value):
-    """GPA is supplied by the university, never inferred from assessment scores."""
     if value is None:
         return None
     if not isinstance(value, dict):
@@ -112,8 +108,6 @@ class JsonProvider:
 
 
 class SqliteExportProvider:
-    """Sabit export_* sözleşmesini okur. Kaynak veritabanına yazmaz."""
-
     def __init__(self, path):
         self.path = Path(path).resolve()
 
@@ -267,7 +261,6 @@ def validate_snapshot(snapshot):
                     )
             item["details"] = normalize_details(row.get("details"))
             if entity == "courses":
-                # The adapter supplies the final course points on a 4.0 scale.
                 details = row.get("details")
                 saved = details.get("grade_points") if isinstance(details, dict) else None
                 points = row.get("grade_points", saved)
@@ -387,7 +380,6 @@ def demo_snapshot(today=None):
 
 
 def create_demo_database(path):
-    """Sadece seçilen kurgusal deneme veritabanını oluşturur."""
     path = Path(path)
     if path.exists():
         return path

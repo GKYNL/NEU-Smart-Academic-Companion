@@ -1,5 +1,3 @@
-"""Windows bildirimlerinin kısa metinleri ve ortak gönderim işlemi."""
-
 import sys
 import re
 
@@ -46,7 +44,6 @@ def _toast(title, message):
 def send_academic_alert(code, kind, subject, language="tr"):
     if kind not in NOTICE_LABELS or subject not in ("class", "exam", "assignment", "general"):
         return False
-    # winotify uses a PowerShell template; raw source text never enters it.
     code = re.sub(r"[^A-Za-z0-9._ -]", "", str(code))[:30]
     names = {
         "class": ("Ders", "Class"),
@@ -103,7 +100,6 @@ def send_conflict_warning(count, language="tr"):
 
 
 def send_exam_reminder(code, day, time, language):
-    # Only use a restricted course code and validated date/time in a toast.
     code = re.sub(r"[^A-Za-z0-9._ -]", "", str(code))[:30]
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", day):
         return False
@@ -118,7 +114,6 @@ def send_windows_notification(changes, deadlines, language):
         raise ValueError("Invalid count")
     if sys.platform != "win32" or not changes + deadlines:
         return False
-    # winotify metni PowerShell'e gömer; kaynak başlığı ve açıklaması buraya girmez.
     if language == "en":
         parts = []
         if changes:

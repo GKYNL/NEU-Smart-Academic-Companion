@@ -1,5 +1,3 @@
-"""Pure, portable academic rules; no UI, storage or network dependencies."""
-
 from dataclasses import dataclass
 from datetime import date, datetime
 from decimal import Decimal, ROUND_CEILING, ROUND_HALF_UP
@@ -52,12 +50,6 @@ class GradeResult:
 
 
 def grade_result(assessments, target=60, final_floor=0, language="tr"):
-    """Weights are percentages; missing scores are unknown, never silently zero.
-
-    Required final is computed only with a complete 100% plan, exactly one
-    final, and all non-final scores entered. Required score rounds UP to .01.
-    A user-defined final minimum is applied separately from the weighted target.
-    """
     target = number(target, "Hedef")
     final_floor = number(final_floor, "Final alt sınırı")
     rows = list(assessments)
@@ -144,7 +136,6 @@ def grade_result(assessments, target=60, final_floor=0, language="tr"):
 
 
 def semester_gpa(entries):
-    """Each entry is a pair of course credits and points on a 4.0 scale."""
     credits = Decimal(0)
     total = Decimal(0)
     for credit, points in entries:
@@ -160,10 +151,6 @@ def semester_gpa(entries):
 
 
 def attendance_summary(records, minimum=70):
-    """Cancelled meetings are excluded; excused absences count as absent.
-
-    This conservative personal convention is explicit in the UI, not a policy.
-    """
     rows = list(records)
     held = [r for r in rows if r["status"] != "cancelled"]
     present = sum(r["status"] == "present" for r in held)

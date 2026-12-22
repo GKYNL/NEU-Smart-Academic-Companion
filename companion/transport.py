@@ -1,5 +1,3 @@
-"""Yayımlanan hafta içi tarifesi. Konum veya ara durak varış tahmini üretmez."""
-
 from datetime import date, datetime, time, timedelta
 import json
 from pathlib import Path

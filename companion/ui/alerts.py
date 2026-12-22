@@ -1,5 +1,3 @@
-"""Only show a schedule warning when published times actually conflict."""
-
 from datetime import date, datetime
 
 import flet as ft

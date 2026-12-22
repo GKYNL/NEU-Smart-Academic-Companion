@@ -1,5 +1,3 @@
-"""Use the project's own Python environment if packages are missing."""
-
 import subprocess
 import sys
 from importlib.metadata import PackageNotFoundError, version

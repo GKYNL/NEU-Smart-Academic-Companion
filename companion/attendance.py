@@ -1,5 +1,3 @@
-"""Ders sonu soruları ve öğrencinin resmî olmayan kişisel devam kaydı."""
-
 from datetime import datetime, time, timedelta
 import hashlib
 import json
@@ -43,7 +41,6 @@ def _answer(db, question, status, now):
 
 
 def parse_action(uri):
-    """Dosya açmadan bağlantının tam biçimini kontrol eder."""
     if not isinstance(uri, str) or len(uri) > 512 or any(c.isspace() for c in uri):
         return None
     try:
@@ -70,7 +67,6 @@ def parse_action(uri):
 
 
 def consume_action(repo, uri, clock=None):
-    """Bildirim bağlantısı yalnızca kendi, süresi dolmamış tek kullanımlık kaydını yanıtlar."""
     action = parse_action(uri)
     if action is None:
         return False
@@ -78,7 +74,6 @@ def consume_action(repo, uri, clock=None):
     try:
         now = _now(clock or (lambda: datetime.now().astimezone()))
         with repo.connection() as db:
-            # The transaction also prevents two rapid toast clicks from answering twice.
             db.execute("BEGIN IMMEDIATE")
             question = db.execute(
                 "SELECT * FROM attendance_questions WHERE key=?", (key,)
@@ -129,7 +124,6 @@ class AttendanceService:
         for question in self.pending():
             if question["notified"]:
                 continue
-            # Previous unanswered days stay in the app, but do not produce old toasts.
             zone = self._zone(question["timezone"], now)
             local_now = now.astimezone(zone)
             if question["day"] != local_now.date().isoformat():
@@ -152,7 +146,6 @@ class AttendanceService:
                     language,
                 )
             except Exception:
-                # Answers are always available inside the app if Windows rejects a toast.
                 pass
         return self._changed(changed)
 
@@ -183,7 +176,6 @@ class AttendanceService:
             end = datetime.combine(day, time.fromisoformat(row["end_time"]), zone)
             evening = datetime.combine(day, time(18), zone)
             meetings.append((row, details, day, max(end, evening)))
-        # Even an early class is asked about after the last class of that day has ended.
         if not meetings or now < max(meeting[3] for meeting in meetings):
             return False
         changed = False

@@ -1,5 +1,3 @@
-"""Ayarlar ekranındaki sürüm kontrolü ve kullanıcı onaylı kurulum."""
-
 import asyncio
 from datetime import datetime, timedelta, timezone
 import os
@@ -100,7 +98,6 @@ class UpdatePanel:
         self.phase = "Kurulum açılıyor…"
         self._refresh()
         try:
-            # İndirme ile yükleme arasında dosya değişmişse tekrar doğrulanır.
             path = await asyncio.to_thread(self.service.download, self.result)
             launch_installer(path)
         except (UpdateError, OSError):

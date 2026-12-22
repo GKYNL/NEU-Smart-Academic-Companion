@@ -1,5 +1,3 @@
-"""Yayın adresini kontrol eder ve kurulum dosyasını doğrulayarak indirir."""
-
 import hashlib
 from http.client import HTTPException
 import ipaddress

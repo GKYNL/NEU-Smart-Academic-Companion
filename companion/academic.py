@@ -1,5 +1,3 @@
-"""Kişisel hedefleri ve yayımlanan kayıtları kullanan basit akademik hesaplar."""
-
 from datetime import date, datetime, time, timedelta
 import json
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
@@ -134,12 +132,10 @@ def task_priorities(repo, tasks, now, language):
 
 
 def class_intervals(repo, day, zone):
-    """Kaynağın saat dilimindeki haftalık dersleri planın saatine çevir."""
     blocked = []
     for row in repo.schedule():
         name = repo.details("schedule", row["id"]).get("timezone")
         source_zone = _timezone(name, zone)
-        # Farklı saat dilimlerinde bir ders komşu takvim gününe taşınabilir.
         for offset in (-1, 0, 1):
             source_day = day + timedelta(days=offset)
             if source_day.weekday() != row["weekday"]:
@@ -221,7 +217,6 @@ def study_jobs(repo, courses, analyses, priorities, now, language):
 
 def free_slot(day, now, blocked, deadline, minutes):
     start = max(datetime.combine(day, time(8), now.tzinfo), now)
-    # Saatleri beş dakikalık sınırlara yuvarla; geçmişe oturum yerleştirme.
     rounded = start.replace(second=0, microsecond=0)
     if rounded < start:
         rounded += timedelta(minutes=1)
